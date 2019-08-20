@@ -22,7 +22,7 @@ _**D** - deve ser instalado com a flag '-D' indicando que é apenas para desenvo
 # Exercícios
 
 ## Módulos
-* [Módulo 01](https://github.com/ArturMassaro/GoStack08-Modulo-01)
+* [Módulo 01](https://github.com/brenonovelli/GoStack08/tree/master/modulo01)
 
 ## Desafios
-* [Desafio 01](https://github.com/ArturMassaro/GoStack08-Desafio-01)
+* [Desafio 01](https://github.com/brenonovelli/GoStack08/tree/master/desafio01)
