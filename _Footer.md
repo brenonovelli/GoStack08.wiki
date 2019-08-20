@@ -1,1 +1,0 @@
-![](https://app.rocketseat.com.br/static/a4edba24f9a571dbb09c831694960cdf.png)
